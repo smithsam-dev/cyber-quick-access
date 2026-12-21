@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Cyber Quick Access",
+  "version": "1.0.0",
+  "description": "A compact launcher for trusted cyber security and threat intelligence tools.",
+  "action": {
+    "default_title": "Cyber Quick Access",
+    "default_popup": "popup.html"
+  }
+}
