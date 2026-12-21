@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyber Quick Access</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true"><span>⌁</span></div>
+      <div class="brand-copy"><h1>Cyber<span>desk</span></h1><p>Security tools, one click away</p></div>
+      <button id="themeButton" class="theme-button" title="Toggle appearance" aria-label="Toggle appearance">◐</button>
+    </header>
+
+    <section class="hero">
+      <div class="hero-kicker"><span class="pulse"></span> QUICK ACCESS</div>
+      <h2>Your security<br>toolkit.</h2>
+      <p>Find a tool, then open it with your query ready.</p>
+      <label class="searchbox">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search a domain, IP, URL…" autocomplete="off" spellcheck="false" aria-label="Search a domain, IP, or URL">
+        <kbd>↵</kbd>
+      </label>
+      <div class="query-hint">Queries open on the selected provider</div>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="Tool categories"></nav>
+    <section class="section-head"><h3 id="sectionTitle">Popular tools</h3><span id="toolCount"></span></section>
+    <section id="toolGrid" class="tool-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty" hidden>No tools found. Try another search.</p>
+    <footer><span>Built for curious defenders</span><span class="privacy">↗ Opens external sites</span></footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
